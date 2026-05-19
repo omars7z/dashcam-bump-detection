@@ -1,0 +1,25 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+debug.log
+
+# Large binaries (use scripts/download_real_dashcam.py after clone)
+models/weights/*.pt
+models/weights/*.pth
+yolo11n.pt
+yolo*.pt
+*.pth
+samples/videos/*.mp4
+samples/videos/_download_cache/
+samples/videos/_synthetic_backup/
+
+# Training data & outputs
+data/
+runs/
+output_video/*.mp4
+
+*.tmp
+.DS_Store

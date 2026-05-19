@@ -1,0 +1,2 @@
+# Git LFS (optional — enable if you install git-lfs and want videos in the repo)
+# samples/videos/*.mp4 filter=lfs diff=lfs merge=lfs -text

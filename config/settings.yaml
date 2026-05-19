@@ -1,0 +1,26 @@
+# Road Bump Detection — project configuration
+
+project:
+  name: "Road Bump Detection and Tracking System"
+
+classes:
+  - "Marked Bump"
+  - "Unmarked Bump"
+
+models:
+  yolo_custom: "models/weights/yolo_best.pt"
+  yolo_fallback: "yolo11n.pt"
+  frcnn: "models/weights/frcnn_best.pth"
+  frcnn_num_classes: 3
+
+inference:
+  confidence: 0.3
+  yolo_tracker: "bytetrack.yaml"
+  device: "auto"  # auto | cuda | cpu
+
+paths:
+  input_video: "input_video"
+  output_video: "output_video"
+  samples_videos: "samples/videos"
+  samples_images: "samples/images"
+  runs: "runs"
